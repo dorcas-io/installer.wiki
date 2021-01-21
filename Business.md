@@ -23,7 +23,7 @@ This assumes you have (or your business has) a Heroku account. If not [create on
 
 Once logged in, click the button below:
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/dorcas-io/installer/tree/main)
 
 ### Support or Contact
 
