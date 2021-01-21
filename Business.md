@@ -15,9 +15,9 @@ We provide deployment guides for both production use (for businesses that wish t
 #### Production (for Businesses)
 
 Chances are that you will not be hosting the software on your local PC so so we have provided easy to use installation links with the top business providers such as:
-- [Heroku](#anchors-in-markdown)
+- [Heroku](#dorcas-business-with-heroku)
 
-##### (#Deploying with Heroku)
+##### Deploying with Heroku (#dorcas-business-with-heroku)
 
 This assumes you have (or your business has) a Heroku account. If not [create one here](https://signup.heroku.com/)
 
