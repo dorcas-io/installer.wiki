@@ -19,11 +19,25 @@ Chances are that you will not be hosting the software on your local PC so so we 
 
 ##### Deploying with Heroku (#dorcas-business-with-heroku)
 
-This assumes you have (or your business has) a Heroku account. If not [create one here](https://signup.heroku.com/)
+This assumes you have (or your business has) a Heroku account. If not [create one here](https://signup.heroku.com/). Also ensure account is VERIFIED by adding a payment card. Login to the account.
 
-Once logged in, click the button below:
+Setup the installer on your Mac or Ubuntu PC, the following are requirements:
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/dorcas-io/installer/tree/main)
+- Git
+- Node & NPM
+- Docker Desktop
+- Ansible (if running the installer developer mode)
+
+  Once these are present, run this on a command line:
+
+```
+$ npm i @dorcas-io/dorcas-installer
+$ dorcas deploy --business --platform heroku --email youremail@gmail.com
+```
+
+<!--Once logged in, click the button below:
+
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/dorcas-io/installer/tree/main)-->
 
 ### Support or Contact
 
