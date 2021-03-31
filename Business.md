@@ -14,7 +14,7 @@ We provide deployment guides for both production use (for businesses that wish t
 
 #### Production (for Businesses)
 
-Chances are that you will not be hosting the software on your local PC so so we have provided easy to use installation links with the top business providers such as:
+Chances are that you will not be hosting the software on your local PC so so we have provided deployement guides for the top business providers such as:
 - [Heroku](#dorcas-business-with-heroku)
 
 ##### Deploying with Heroku (#dorcas-business-with-heroku)
